@@ -1,5 +1,5 @@
 
-# Hi, I'm Arwa! 👋
+# Hi, I'm Arwa! 
 
 I'm a second-year Computer Science student at the
 University of Toronto, interested in artificial
@@ -11,7 +11,7 @@ intelligence, cognitive science, and software development.
 - 🧠 Interested in AI, ML, and human cognition
 - 💻 Exploring AI-assisted software development
 - 🌱 Currently expanding my technical portfolio
-- 🤝 Open to research, internships, and collaboration
+-  Open to research, internships, and collaboration
 
 ### Technical Skills
 
